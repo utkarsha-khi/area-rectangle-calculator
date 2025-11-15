@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Area of Rectangle</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: grey;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        h1 {
+            color:black;
+        }
+
+        button {
+            padding: 10px 15px;
+            font-size: 16px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Rectangle Area Calculator</h1>
+    <p>Click the button to enter length and breadth.</p>
+
+    <button onclick="findArea()">Calculate Area</button>
+
+    <script>
+        function findArea() {
+        
+            let length = prompt("Enter length of rectangle:");
+            let breadth = prompt("Enter breadth of rectangle:");
+
+            
+            length = parseFloat(length);
+            breadth = parseFloat(breadth);
+
+            
+            let area = length * breadth;
+
+            
+            alert("The area of the rectangle is: " + area);
+            console.log("Length:", length);
+            console.log("Breadth:", breadth);
+            console.log("Area:", area);
+        }
+    </script>
+
+</body>
+</html>
